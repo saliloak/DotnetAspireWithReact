@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- This repo uses SHA-256 git object format, which SourceLink rejects as an invalid commit hash. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>
